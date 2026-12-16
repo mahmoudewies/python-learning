@@ -1,68 +1,91 @@
+ <div align="center">
 
-<div align="center">
+# PYTHON LEARNING
 
-# <span style="color:#B9A2FF">PYTHON LEARNING</span>
+### `DATA ANALYTICS LEARNING PATH / 001`
 
-### `PERSONAL DEVELOPMENT ARCHIVE / 001`
+**Building Python Skills for Data Analysis.**
 
-**From Fundamentals to Practical Development.**
-
-A structured journey through Python programming, hands-on practice, and practical projects.
+A structured learning repository documenting Python fundamentals, problem-solving, data manipulation, and practical analytical applications.
 
 ![Python](https://img.shields.io/badge/Python-3-6D4AFF?style=for-the-badge&logo=python&logoColor=white)
+![Focus](https://img.shields.io/badge/FOCUS-DATA_ANALYSIS-B9A2FF?style=for-the-badge)
 ![Status](https://img.shields.io/badge/STATUS-IN_PROGRESS-B9A2FF?style=for-the-badge)
 
 </div>
 
 ---
 
-## <span style="color:#B9A2FF">01 // ABOUT</span>
+## <span style="color:#B9A2FF">01 // ABOUT THIS REPOSITORY</span>
 
-This repository documents my journey in learning Python, from the fundamentals to more advanced programming concepts.
+This repository documents my journey of learning Python as part of my Data Analytics roadmap.
 
-The focus is on understanding concepts, solving problems, and applying knowledge through practical projects.
+The goal is to build a solid programming foundation and gradually apply Python to real-world data analysis tasks.
+
+Rather than focusing on theory alone, each learning stage combines fundamental concepts, coding exercises, problem-solving, and practical projects.
 
 ## <span style="color:#B9A2FF">02 // LEARNING ROADMAP</span>
 
-- [ ] Python Fundamentals
-- [ ] Control Flow & Loops
-- [ ] Data Structures
-- [ ] Functions & Modules
-- [ ] File Handling & Error Handling
-- [ ] Object-Oriented Programming
-- [ ] Debugging & Code Quality
-- [ ] Standard Library
-- [ ] Practical Projects
+| STAGE | TOPICS | STATUS |
+|:---:|---|:---:|
+| 01 | Python Fundamentals | 🔄 In Progress |
+| 02 | Control Flow & Loops | ⏳ Upcoming |
+| 03 | Data Structures | ⏳ Upcoming |
+| 04 | Functions & Modules | ⏳ Upcoming |
+| 05 | File Handling & Error Handling | ⏳ Upcoming |
+| 06 | Python for Data Analysis | ⏳ Upcoming |
+| 07 | NumPy & Pandas | ⏳ Upcoming |
+| 08 | Exploratory Data Analysis (EDA) | ⏳ Upcoming |
+| 09 | Practical Data Analysis Projects | ⏳ Upcoming |
 
 ## <span style="color:#B9A2FF">03 // CURRENT PROGRESS</span>
 
-| Topic | Progress |
-|---|---|
-| Python Setup & Syntax | Completed |
-| Output & Input | Completed |
-| Variables & Comments | Completed |
-| f-Strings | Completed |
+**Phase 01 — Python Fundamentals**
 
-## <span style="color:#B9A2FF">04 // PROJECTS</span>
+| CONCEPT | STATUS |
+|---|:---:|
+| Python Setup & Syntax | ✅ |
+| Output & Input | ✅ |
+| Variables & Data Types | ✅ |
+| Comments | ✅ |
+| String Formatting (f-Strings) | ✅ |
 
-| Project | Description |
-|---|---|
-| Identity Verification System | A simple terminal application using Python fundamentals |
+*Progress will be updated as new concepts are completed and practiced.*
 
-## <span style="color:#B9A2FF">05 // TOOLS</span>
+## <span style="color:#B9A2FF">04 // PRACTICAL PROJECTS</span>
+
+| PROJECT | DESCRIPTION | CONCEPTS |
+|---|---|---|
+| Identity Verification System | A terminal-based application that collects and displays user identity information. | Variables, Input, Output, Strings, f-Strings |
+
+Each project is designed to apply the concepts learned in its corresponding stage.
+
+## <span style="color:#B9A2FF">05 // TECHNOLOGY STACK</span>
+
+**Programming**
 
 ![Python](https://img.shields.io/badge/Python-6D4AFF?style=flat-square&logo=python&logoColor=white)
+
+**Development Environment**
+
 ![VS Code](https://img.shields.io/badge/VS_Code-171329?style=flat-square&logo=visualstudiocode&logoColor=B9A2FF)
-![PyCharm](https://img.shields.io/badge/PyCharm-171329?style=flat-square&logo=pycharm&logoColor=B9A2FF)
+
+**Version Control**
+
 ![Git](https://img.shields.io/badge/Git-6D4AFF?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-171329?style=flat-square&logo=github&logoColor=B9A2FF)
+
+**Upcoming Data Analysis Tools**
+
+![NumPy](https://img.shields.io/badge/NumPy-150458?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
 ---
 
 <div align="center">
 
-**<span style="color:#B9A2FF">LEARN. BUILD. IMPROVE.</span>**
+**<span style="color:#B9A2FF">LEARN. ANALYZE. BUILD.</span>**
 
-`A continuous journey in Python development.`
+`From Python fundamentals to data-driven problem solving.`
 
 </div>
