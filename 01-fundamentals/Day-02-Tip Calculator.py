@@ -1,3 +1,24 @@
+# ==================================================
+# Project: Tip Calculator
+# Description: Calculates the total bill, tip amount,
+#              and each person's share.
+#
+# Concepts Practiced:
+# - Data Types
+# - Variables
+# - User Input
+# - Type Conversion
+# - Mathematical Operators
+# - Arithmetic Expressions
+# - Built-in Functions (round)
+# - f-Strings
+#
+# Example Usage:
+# Total Bill: $100
+# Tip Percentage: 10%
+# Number of People: 2
+# Each Person Pays: $55.00
+# ==================================================
 
 print("=" * 45)
 print("           TIP CALCULATOR")
