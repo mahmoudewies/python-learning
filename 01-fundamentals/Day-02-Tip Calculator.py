@@ -3,16 +3,14 @@
 # CATEGORY: Python Fundamentals
 # ============================================================
 #
-# Concepts Practiced:
+# LEARNING FOCUS:
 # - Data Types
 # - Variables
-# - User Input
 # - Type Conversion
 # - Mathematical Operators
 # - Arithmetic Expressions
 # - Built-in Functions (round)
-# - f-Strings
-#
+#=============================================================
 # Example Usage:
 # Total Bill: $100
 # Tip Percentage: 10%
