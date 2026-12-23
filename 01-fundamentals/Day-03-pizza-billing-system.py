@@ -3,18 +3,12 @@
 # CATEGORY: Python Fundamentals
 # ============================================================
 #
-# CONCEPTS & TOOLS USED:
-#
-# [01] Variables & Data Types
-# [02] User Input          -> input()
-# [03] Output              -> print()
-# [04] Conditional Logic   -> if / elif / else
-# [05] Comparison Operators
-# [06] String Methods      -> .upper() / .ljust()
-# [07] F-Strings           -> Formatted Output
-# [08] String Concatenation
-# [09] String Formatting   -> Receipt Alignment
-# [10] Basic Input Validation
+# LEARNING FOCUS:
+# [01] Conditional Logic   -> if / elif / else
+# [02] Comparison Operators
+# [03] String Methods      -> .upper() / .ljust()
+# [04] String Concatenation
+# [05] String Formatting   -> Receipt Alignment
 #
 # ============================================================
 print("="*45)
