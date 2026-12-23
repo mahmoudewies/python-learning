@@ -1,7 +1,7 @@
 # ==================================================
 # Project: Tip Calculator
-# Description: Calculates the total bill, tip amount,
-#              and each person's share.
+# CATEGORY: Python Fundamentals
+# ============================================================
 #
 # Concepts Practiced:
 # - Data Types
