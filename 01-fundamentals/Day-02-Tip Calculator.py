@@ -2,7 +2,6 @@
 # Project: Tip Calculator
 # CATEGORY: Python Fundamentals
 # ============================================================
-#
 # LEARNING FOCUS:
 # - Data Types
 # - Variables
