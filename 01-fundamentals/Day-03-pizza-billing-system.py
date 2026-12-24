@@ -2,14 +2,12 @@
 # PROJECT: Python Pizza Billing System
 # CATEGORY: Python Fundamentals
 # ============================================================
-#
 # LEARNING FOCUS:
 # [01] Conditional Logic   -> if / elif / else
 # [02] Comparison Operators
 # [03] String Methods      -> .upper() / .ljust()
 # [04] String Concatenation
 # [05] String Formatting   -> Receipt Alignment
-#
 # ============================================================
 print("="*45)
 print("     Welcome to python pizza delveries!")
