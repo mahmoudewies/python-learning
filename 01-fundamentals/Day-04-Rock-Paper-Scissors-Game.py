@@ -38,7 +38,7 @@ SCISSORS = """
 ---.__(___)
 """
 print("="*45)
-print("     Welcome In Rock Paper Scissors Game")
+print("         Welcome In Rock Paper Scissors Game")
 print("="*45)
 print("     THE RULES OF THE GAME ")
 print("="*45)
@@ -75,13 +75,14 @@ else :
     elif comp_choice== 2:
         print(SCISSORS)
     if ur_choice == comp_choice :
-        print ("Draw")
+        print("="*45)
+        print (" ".ljust(20)+"Draw :):)")
+        print("="*45)
     elif [ur_choice,comp_choice] in win_list :
-        print ("You Win @@")
+        print("="*45)
+        print (" ".ljust(15)+"You Win @@")
+        print("="*45)
     elif [ur_choice , comp_choice] in lose_list :
-        print ("You lose :(:(")
-    
-        
-        
-
-
+        print("="*45)
+        print (" ".ljust(15)+"You lose :(:(")
+        print("="*45)
