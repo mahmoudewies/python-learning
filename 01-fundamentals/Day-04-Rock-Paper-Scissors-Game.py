@@ -3,10 +3,10 @@
 # CATEGORY: Python Fundamentals
 #=================================================================
 # LEARNING FOCUS:
-# [07] Lists & Nested Lists
-# [08] Random Module       -> random.randint()
-# [09] List Indexing
-# [10] ASCII Art
+# [01] Lists & Nested Lists
+# [02] Random Module       -> random.randint()
+# [03] List Indexing
+# [04] ASCII Art
 #=================================================================
 
 import random
