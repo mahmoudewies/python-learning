@@ -1,4 +1,15 @@
-
+#=================================================================
+# PROJECT: Caesar Cipher
+# CATEGORY: Python Fundamentals
+#=================================================================
+# LEARNING FOCUS:
+# [01] Lists & List Operations
+# [02] Functions & Parameters
+# [03] For Loops           -> Iteration
+# [04] Conditional Logic   -> if / else
+# [05] String Operations   -> index(), lower()
+# [06] Mathematical Logic  -> Modulo (%)
+#=================================================================
 logo = """           
  ,adPPYba, ,adPPYYba,  ,adPPYba, ,adPPYba, ,adPPYYba, 8b,dPPYba,  
 a8"     "" ""     `Y8 a8P_____88 I8[    "" ""     `Y8 88P'   "Y8  
