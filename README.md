@@ -6,7 +6,7 @@
 
 **Building Python Skills for Data Analysis.**
 
-A structured learning repository documenting my journey from Python fundamentals to problem-solving, data manipulation, and practical analytical applications.
+A structured learning repository documenting my journey from Python fundamentals to problem-solving, programming applications, and practical data analysis.
 
 ![Python](https://img.shields.io/badge/Python-3-6D4AFF?style=for-the-badge&logo=python&logoColor=white)
 ![Focus](https://img.shields.io/badge/FOCUS-DATA_ANALYTICS-B9A2FF?style=for-the-badge)
@@ -27,7 +27,7 @@ My learning approach combines:
 - Python programming fundamentals.
 - Algorithmic thinking and problem-solving.
 - Hands-on coding exercises and challenges.
-- Practical projects and applications.
+- Practical programming projects.
 - Gradual transition toward data manipulation and analysis.
 
 Rather than focusing on theory alone, each learning stage emphasizes practical implementation, experimentation, and continuous improvement.
@@ -74,27 +74,31 @@ Rather than focusing on theory alone, each learning stage emphasizes practical i
 - Managing collections using lists and dictionaries.
 - Iterating through structured data.
 - Finding maximum values and handling tied results.
-- Breaking complex problems into smaller steps.
+- Breaking problems into smaller logical steps.
 - Designing reusable functions.
-- Handling user input and controlling program flow.
+- Applying mathematical and logical operations.
 - Building interactive command-line applications.
 
 *Completed concepts have been studied and applied through practical exercises and projects.*
 
 ## <span style="color:#B9A2FF">04 // PRACTICAL PROJECTS</span>
 
-Hands-on projects developed throughout the learning journey.
+A collection of hands-on Python applications developed throughout the learning journey.
 
-| PROJECT | DESCRIPTION | KEY CONCEPTS |
-|---|---|---|
-| Identity Verification System | A terminal-based application for collecting and displaying user information. | Variables, Input, Output, Strings, f-Strings |
-| Life in Weeks | Calculates the remaining weeks based on a person's age and life expectancy. | Functions, Parameters, Arithmetic |
-| Love Calculator | An interactive program that calculates compatibility using character counting. | Strings, Loops, Conditions |
-| Caesar Cipher | An encryption and decryption program based on character shifting. | Functions, Loops, Lists, Conditions |
-| Silent Auction | A bidding application that collects bids and determines the highest bidder. | Dictionaries, While Loops, Conditions |
-| Calculator | A modular calculator implementing reusable mathematical operations. | Functions, Parameters, Return, Conditional Logic |
+| DAY | PROJECT | DESCRIPTION | KEY CONCEPTS |
+|:---:|---|---|---|
+| 01 | [Identity Verification System](01-fundamentals/Day-01-Identity-Verification.py) | Collects user information and generates a formatted identity profile. | Variables, Input, Output, Strings, F-Strings |
+| 02 | [Tip Calculator](01-fundamentals/Day-02-Tip%20Calculator.py) | Calculates tips, total bills, and individual payments when splitting a bill. | Data Types, Type Conversion, Arithmetic, Built-in Functions |
+| 03 | [Pizza Billing System](01-fundamentals/Day-03-pizza-billing-system.py) | Generates a pizza order receipt based on selected options and additional toppings. | Conditional Logic, Comparison Operators, String Methods, Formatting |
+| 04 | [Rock Paper Scissors Game](01-fundamentals/Day-04-Rock-Paper-Scissors-Game.py) | An interactive game where the user competes against a randomly generated computer choice. | Lists, Nested Lists, Random Module, Indexing |
+| 05 | [Password Generator](01-fundamentals/Day-05-Password%20Generator.py) | Generates randomized passwords using user-defined numbers of letters, symbols, and digits. | Lists, For Loops, Random Module, List Methods |
+| 06 | [Caesar Cipher](01-fundamentals/Day-06-Caesar%20Cipher.py) | Encrypts and decrypts messages using a character-shifting algorithm. | Functions, Parameters, Loops, Lists, Modulo |
+| 07 | [Silent Auction](01-fundamentals/Day-07-Silent%20Auction.py) | Collects multiple bids and identifies the highest bidder, including tied results. | Dictionaries, While Loops, For Loops, Conditional Logic |
+| 08 | [Infinity Calculator](01-fundamentals/Day-08-Infinity_Calculator.py) | A command-line calculator supporting continuous calculations and reusable mathematical operations. | Functions, Parameters, Return Statements, While Loops, Conditional Logic |
 
-*Projects are continuously developed and refined as new programming concepts are introduced.*
+**Repository Directory:** [`01-fundamentals/`](01-fundamentals/)
+
+*Each project demonstrates the practical application of concepts introduced during its corresponding learning stage.*
 
 ## <span style="color:#B9A2FF">05 // TECHNOLOGY STACK</span>
 
