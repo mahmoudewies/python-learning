@@ -6,10 +6,10 @@
 
 **Building Python Skills for Data Analysis.**
 
-A structured learning repository documenting Python fundamentals, problem-solving, data manipulation, and practical analytical applications.
+A structured learning repository documenting my journey from Python fundamentals to problem-solving, data manipulation, and practical analytical applications.
 
 ![Python](https://img.shields.io/badge/Python-3-6D4AFF?style=for-the-badge&logo=python&logoColor=white)
-![Focus](https://img.shields.io/badge/FOCUS-DATA_ANALYSIS-B9A2FF?style=for-the-badge)
+![Focus](https://img.shields.io/badge/FOCUS-DATA_ANALYTICS-B9A2FF?style=for-the-badge)
 ![Status](https://img.shields.io/badge/STATUS-IN_PROGRESS-B9A2FF?style=for-the-badge)
 
 </div>
@@ -20,45 +20,79 @@ A structured learning repository documenting Python fundamentals, problem-solvin
 
 This repository documents my journey of learning Python as part of my Data Analytics roadmap.
 
-The goal is to build a solid programming foundation and gradually apply Python to real-world data analysis tasks.
+The objective is to develop strong programming fundamentals, improve logical thinking, and build the ability to solve problems through code.
 
-Rather than focusing on theory alone, each learning stage combines fundamental concepts, coding exercises, problem-solving, and practical projects.
+My learning approach combines:
+
+- Python fundamentals and programming concepts.
+- Algorithmic thinking and problem-solving.
+- Hands-on coding exercises and challenges.
+- Small practical projects.
+- Gradual transition toward data manipulation and analysis.
+
+Rather than focusing on theory alone, every stage emphasizes practical implementation and independent problem-solving.
 
 ## <span style="color:#B9A2FF">02 // LEARNING ROADMAP</span>
 
 | STAGE | TOPICS | STATUS |
 |:---:|---|:---:|
-| 01 | Python Fundamentals | 🔄 In Progress |
-| 02 | Control Flow & Loops | ⏳ Upcoming |
-| 03 | Data Structures | ⏳ Upcoming |
-| 04 | Functions & Modules | ⏳ Upcoming |
-| 05 | File Handling & Error Handling | ⏳ Upcoming |
-| 06 | Python for Data Analysis | ⏳ Upcoming |
-| 07 | NumPy & Pandas | ⏳ Upcoming |
-| 08 | Exploratory Data Analysis (EDA) | ⏳ Upcoming |
-| 09 | Practical Data Analysis Projects | ⏳ Upcoming |
+| 01 | Python Fundamentals | ✅ Completed |
+| 02 | Control Flow & Loops | ✅ Practiced |
+| 03 | Data Structures (Lists & Dictionaries) | 🔄 In Progress |
+| 04 | Functions & Code Organization | 🔄 In Progress |
+| 05 | Advanced Functions & Modules | ⏳ Upcoming |
+| 06 | File Handling & Error Handling | ⏳ Upcoming |
+| 07 | Object-Oriented Programming | ⏳ Upcoming |
+| 08 | Python for Data Analysis | ⏳ Upcoming |
+| 09 | NumPy & Pandas | ⏳ Upcoming |
+| 10 | Exploratory Data Analysis (EDA) | ⏳ Upcoming |
+| 11 | Practical Data Analysis Projects | ⏳ Upcoming |
 
 ## <span style="color:#B9A2FF">03 // CURRENT PROGRESS</span>
 
-**Phase 01 — Python Fundamentals**
+**Current Phase — Python Programming & Problem Solving**
+
+### Core Concepts
 
 | CONCEPT | STATUS |
 |---|:---:|
-| Python Setup & Syntax | ✅ |
-| Output & Input | ✅ |
-| Variables & Data Types | ✅ |
-| Comments | ✅ |
-| String Formatting (f-Strings) | ✅ |
+| Python Syntax & Variables | ✅ |
+| Data Types & Type Conversion | ✅ |
+| Input & Output | ✅ |
+| Strings & String Formatting | ✅ |
+| Conditional Statements (if / elif / else) | ✅ |
+| For & While Loops | ✅ |
+| Lists & Dictionaries | 🔄 |
+| Functions | 🔄 |
+| Parameters & Arguments | 🔄 |
+| Return Statements | 🔄 |
+| Nested Logic & Problem Solving | 🔄 |
 
-*Progress will be updated as new concepts are completed and practiced.*
+### Problem-Solving Skills
+
+- Working with loops and conditional logic.
+- Managing and accessing dictionary data.
+- Finding maximum values and handling equal results.
+- Breaking problems into smaller logical steps.
+- Writing reusable functions.
+- Handling user input and program flow.
+
+*Progress represents concepts practiced through exercises and projects, not necessarily complete mastery.*
 
 ## <span style="color:#B9A2FF">04 // PRACTICAL PROJECTS</span>
 
-| PROJECT | DESCRIPTION | CONCEPTS |
-|---|---|---|
-| Identity Verification System | A terminal-based application that collects and displays user identity information. | Variables, Input, Output, Strings, f-Strings |
+Hands-on projects developed throughout the learning journey.
 
-Each project is designed to apply the concepts learned in its corresponding stage.
+| PROJECT | DESCRIPTION | KEY CONCEPTS |
+|---|---|---|
+| Identity Verification System | A terminal-based application for collecting and displaying user information. | Variables, Input, Output, Strings, f-Strings |
+| Life in Weeks | Calculates the remaining weeks based on a person's age and life expectancy. | Functions, Parameters, Arithmetic |
+| Love Calculator | A simple interactive program that calculates compatibility using character counting. | Strings, Loops, Conditions |
+| Caesar Cipher | An encryption and decryption program based on character shifting. | Functions, Loops, Lists, Conditions |
+| Silent Auction | A bidding application that collects bids and determines the highest bidder. | Dictionaries, While Loops, Conditions |
+| Calculator | A modular calculator implementing reusable mathematical operations. | Functions, Parameters, Return, Conditional Logic |
+
+*Projects are added as they are developed and refined.*
 
 ## <span style="color:#B9A2FF">05 // TECHNOLOGY STACK</span>
 
@@ -79,6 +113,7 @@ Each project is designed to apply the concepts learned in its corresponding stag
 
 ![NumPy](https://img.shields.io/badge/NumPy-150458?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-171329?style=flat-square&logo=python&logoColor=B9A2FF)
 
 ---
 
