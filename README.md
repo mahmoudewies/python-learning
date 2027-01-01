@@ -20,26 +20,26 @@ A structured learning repository documenting my journey from Python fundamentals
 
 This repository documents my journey of learning Python as part of my Data Analytics roadmap.
 
-The objective is to develop strong programming fundamentals, improve logical thinking, and build the ability to solve problems through code.
+The main objective is to build a strong programming foundation, develop logical thinking, and gain the ability to solve problems independently through code.
 
 My learning approach combines:
 
-- Python fundamentals and programming concepts.
+- Python programming fundamentals.
 - Algorithmic thinking and problem-solving.
 - Hands-on coding exercises and challenges.
-- Small practical projects.
+- Practical projects and applications.
 - Gradual transition toward data manipulation and analysis.
 
-Rather than focusing on theory alone, every stage emphasizes practical implementation and independent problem-solving.
+Rather than focusing on theory alone, each learning stage emphasizes practical implementation, experimentation, and continuous improvement.
 
 ## <span style="color:#B9A2FF">02 // LEARNING ROADMAP</span>
 
 | STAGE | TOPICS | STATUS |
 |:---:|---|:---:|
 | 01 | Python Fundamentals | ✅ Completed |
-| 02 | Control Flow & Loops | ✅ Practiced |
-| 03 | Data Structures (Lists & Dictionaries) | 🔄 In Progress |
-| 04 | Functions & Code Organization | 🔄 In Progress |
+| 02 | Control Flow & Loops | ✅ Completed |
+| 03 | Data Structures (Lists & Dictionaries) | ✅ Completed |
+| 04 | Functions & Code Organization | ✅ Completed |
 | 05 | Advanced Functions & Modules | ⏳ Upcoming |
 | 06 | File Handling & Error Handling | ⏳ Upcoming |
 | 07 | Object-Oriented Programming | ⏳ Upcoming |
@@ -50,7 +50,7 @@ Rather than focusing on theory alone, every stage emphasizes practical implement
 
 ## <span style="color:#B9A2FF">03 // CURRENT PROGRESS</span>
 
-**Current Phase — Python Programming & Problem Solving**
+**Phase 01 — Python Fundamentals & Problem Solving**
 
 ### Core Concepts
 
@@ -62,22 +62,24 @@ Rather than focusing on theory alone, every stage emphasizes practical implement
 | Strings & String Formatting | ✅ |
 | Conditional Statements (if / elif / else) | ✅ |
 | For & While Loops | ✅ |
-| Lists & Dictionaries | 🔄 |
-| Functions | 🔄 |
-| Parameters & Arguments | 🔄 |
-| Return Statements | 🔄 |
-| Nested Logic & Problem Solving | 🔄 |
+| Lists & Dictionaries | ✅ |
+| Functions | ✅ |
+| Parameters & Arguments | ✅ |
+| Return Statements | ✅ |
+| Nested Logic & Problem Solving | ✅ |
 
 ### Problem-Solving Skills
 
-- Working with loops and conditional logic.
-- Managing and accessing dictionary data.
-- Finding maximum values and handling equal results.
-- Breaking problems into smaller logical steps.
-- Writing reusable functions.
-- Handling user input and program flow.
+- Applying conditional logic and loops.
+- Managing collections using lists and dictionaries.
+- Iterating through structured data.
+- Finding maximum values and handling tied results.
+- Breaking complex problems into smaller steps.
+- Designing reusable functions.
+- Handling user input and controlling program flow.
+- Building interactive command-line applications.
 
-*Progress represents concepts practiced through exercises and projects, not necessarily complete mastery.*
+*Completed concepts have been studied and applied through practical exercises and projects.*
 
 ## <span style="color:#B9A2FF">04 // PRACTICAL PROJECTS</span>
 
@@ -87,12 +89,12 @@ Hands-on projects developed throughout the learning journey.
 |---|---|---|
 | Identity Verification System | A terminal-based application for collecting and displaying user information. | Variables, Input, Output, Strings, f-Strings |
 | Life in Weeks | Calculates the remaining weeks based on a person's age and life expectancy. | Functions, Parameters, Arithmetic |
-| Love Calculator | A simple interactive program that calculates compatibility using character counting. | Strings, Loops, Conditions |
+| Love Calculator | An interactive program that calculates compatibility using character counting. | Strings, Loops, Conditions |
 | Caesar Cipher | An encryption and decryption program based on character shifting. | Functions, Loops, Lists, Conditions |
 | Silent Auction | A bidding application that collects bids and determines the highest bidder. | Dictionaries, While Loops, Conditions |
 | Calculator | A modular calculator implementing reusable mathematical operations. | Functions, Parameters, Return, Conditional Logic |
 
-*Projects are added as they are developed and refined.*
+*Projects are continuously developed and refined as new programming concepts are introduced.*
 
 ## <span style="color:#B9A2FF">05 // TECHNOLOGY STACK</span>
 
